@@ -1,0 +1,53 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+.conda/
+venv/
+env/
+
+# Deep Learning Models
+*.h5
+*.hdf5
+*.keras
+*.weights
+densenet.hdf5
+pretrained_model.h5
+nih/
+
+# Large Data Files
+*.csv
+main_data.csv
+Data_Entry_2017_v2020.csv
+sample.csv
+
+# Images
+IMAGE_DIR/
+*.jpg
+*.jpeg
+*.png
+*.dcm
+
+# Documents
+*.pdf
+*.xlsx
+*.xls
+ChestNext.pdf
+Copy of Copy of List of Private Health Establishments Version MAIN (version 2)-1.xlsx
+Copy of Copy of List of Private Health Establishments Version MAIN (version 2).xlsx
+Copy of List of Public Health Establishments.xlsx
+~$*.xlsx
+
+# IDE
+.vscode/
+
+# Jupyter
+*.ipynb_checkpoints
+practice.ipynb
+
+# OS
+.DS_Store
+
+# HTML output
+index.html
